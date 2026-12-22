@@ -424,6 +424,24 @@ Drishti AI takes user privacy and security seriously:
 
 ---
 
+## 🤝 Open Source Governance & Documentation
+
+| Document | Purpose |
+| :--- | :--- |
+| [ARCHITECTURE.md](ARCHITECTURE.md) | High-level 4-tier architecture and key engineering decisions |
+| [ROADMAP.md](ROADMAP.md) | Completed, ongoing, planned, and blocked milestones |
+| [CONTRIBUTING.md](CONTRIBUTING.md) | Contributor workflow, engineering principles, and PR standards |
+| [MAINTAINERS.md](MAINTAINERS.md) | Core maintainers, responsibilities, and governance model |
+| [RELEASE.md](RELEASE.md) | Release process, SemVer policy, and release checklist |
+| [SECURITY.md](SECURITY.md) | Supported versions and responsible vulnerability disclosure |
+| [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) | Community standards and behavior expectations |
+| [CHANGELOG.md](CHANGELOG.md) | Versioned history of project releases and changes |
+| [.github/ISSUE_TEMPLATE/](.github/ISSUE_TEMPLATE/) | Standardized bug report and feature request templates |
+| [.github/PULL_REQUEST_TEMPLATE.md](.github/PULL_REQUEST_TEMPLATE.md) | Standardized pull request review checklist |
+| [.github/workflows/ci.yml](.github/workflows/ci.yml) | Automated repository integrity, secret scan, and CI workflow |
+
+---
+
 ## 📜 License
 
 This project is licensed under the **MIT License**. See the [LICENSE](LICENSE) file for complete terms.

@@ -1,0 +1,59 @@
+name: CI Checks
+
+on:
+  push:
+    branches: ["main"]
+  pull_request:
+    branches: ["main"]
+
+permissions:
+  contents: read
+
+jobs:
+  repo-integrity:
+    name: Repository Integrity & Docs Check
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Verify required governance files exist
+        run: |
+          for file in \
+            README.md \
+            LICENSE \
+            CONTRIBUTING.md \
+            MAINTAINERS.md \
+            ROADMAP.md \
+            RELEASE.md \
+            SECURITY.md \
+            ARCHITECTURE.md \
+            CODE_OF_CONDUCT.md \
+            CHANGELOG.md \
+            .github/PULL_REQUEST_TEMPLATE.md \
+            .github/ISSUE_TEMPLATE/bug_report.md \
+            .github/ISSUE_TEMPLATE/feature_request.md; do
+            if [ ! -f "$file" ]; then
+              echo "Missing required file: $file"
+              exit 1
+            fi
+          done
+          echo "All required governance and community files are present."
+
+      - name: Check for accidental secrets or keystores
+        run: |
+          if find . -maxdepth 4 \( -name "*.jks" -o -name "*.keystore" -o -name ".env" \) | grep -q .; then
+            echo "ERROR: Potential secret or keystore file committed."
+            find . -maxdepth 4 \( -name "*.jks" -o -name "*.keystore" -o -name ".env" \)
+            exit 1
+          fi
+          echo "No keystore or .env files detected."
+
+      - name: Run Android Gradle tests (when Android project is present)
+        run: |
+          if [ -f "./gradlew" ]; then
+            chmod +x ./gradlew
+            ./gradlew testDebugUnitTest --no-daemon
+          else
+            echo "Skipping Gradle unit tests: no gradlew wrapper in this repository tree."
+          fi

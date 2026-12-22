@@ -49,9 +49,13 @@ Before contributing code, review the architecture specifications in the [`/docs`
 
 ---
 
-## 4. Code of Conduct
+## 4. Governance, Releases & Code of Conduct
 
-Please review our [Code of Conduct](CODE_OF_CONDUCT.md) to ensure an inclusive, respectful environment for all contributors.
+* **Maintainers & Governance:** See [MAINTAINERS.md](MAINTAINERS.md) for area maintainers and review responsibilities.
+* **Architecture & Roadmap:** Review [ARCHITECTURE.md](ARCHITECTURE.md) and [ROADMAP.md](ROADMAP.md) before proposing major changes.
+* **Releases & Versioning:** Follow [RELEASE.md](RELEASE.md) for Semantic Versioning and release checklist requirements.
+* **Issue & PR Templates:** Use the templates in [`.github/ISSUE_TEMPLATE/`](.github/ISSUE_TEMPLATE/) and [`.github/PULL_REQUEST_TEMPLATE.md`](.github/PULL_REQUEST_TEMPLATE.md).
+* **Code of Conduct:** Please review our [Code of Conduct](CODE_OF_CONDUCT.md) to ensure an inclusive, respectful environment for all contributors.
 
 ---
 

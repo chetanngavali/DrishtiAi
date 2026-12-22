@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security Vulnerability Disclosure
+    url: https://github.com/chetanngavali/DrishtiAi/blob/main/SECURITY.md
+    about: Please report security issues privately using our responsible disclosure policy.
+  - name: Documentation & Architecture Guides
+    url: https://github.com/chetanngavali/DrishtiAi/tree/main/docs
+    about: Review system architecture, hardware, backend, and testing specs before opening an issue.
